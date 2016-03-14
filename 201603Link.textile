@@ -1,3 +1,8 @@
 **１．今回の範囲**
 （資料）
 "https://github.com/SITOKYO/Documents/blob/master/0101_Javaの基礎/Javaの基礎（3回目）.pdf":https://github.com/SITOKYO/Documents/blob/master/0101_Javaの基礎/Javaの基礎（3回目）.pdf
+※今回はJavaAPI仕様の説明なので前回よりは比較的簡単だと思います。
+
+なお、次回予定している「デザインパターン」のうち「０．始める前に知っておきたい知識」を説明したいと思います。
+"https://github.com/SITOKYO/Documents/blob/master/0101_Javaの基礎/Javaの基礎（4回目）.pdf":https://github.com/SITOKYO/Documents/blob/master/0101_Javaの基礎/Javaの基礎（4回目）.pdf
+※「デザインパターン」は分量が多いので２回に分けさせていただくかもしてません。
